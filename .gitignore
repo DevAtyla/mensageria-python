@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Saída local de arquivos
+out
+
+# Debug file
+debug.py
+
+# PyCharm project settings
+.idea

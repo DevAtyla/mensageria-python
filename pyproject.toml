@@ -1,0 +1,16 @@
+[project]
+name = "mensageria-python"
+version = "0.1.0"
+description = "Sistema simples de mensageria, feito em Python, totalmente orientado a objetos"
+authors = [
+    {name = "DevAtyla",email = "atyla.silva@bacontabil.com.br"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic[email] (>=2.13.4,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
